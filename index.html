@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Form Validator</title>
+        <link rel="icon" type="image/png" href="media/6819098.png">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@700&family=M+PLUS+Rounded+1c:wght@400;700&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1 id="header-message">Sign up today!</h1>
+            <form id="form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Full Name" required minlength="3" maxlength="100">
+                </div>
+                <div class="form-group">
+                    <label for="phone-input">Phone Number</label>
+                    <input type="tel" id="phone-input" name="phone" placeholder="555-555-5555" 
+                        required pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+                </div>
+                <div class="form-group">
+                    <label for="email-input">Email Address</label>
+                    <input type="email" id="email-input" name="email" placeholder="email@address.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="website">Website URL</label>
+                    <input type="url" id="website" name="website" placeholder="Website URL" required>
+                </div>
+                <div class="form-group">
+                    <label for="password1">Password</label>
+                    <div id="password-requirements">
+                        Must include: uppercase, lowercase, number, and one of (! @ #).
+                    </div>
+                    <input type="password" id="password1" placeholder="Create Password"
+                        minlength="8" maxlength="16" required
+                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#])[A-Za-z0-9!@#]{8,16}$">
+                </div>
+                <div class="form-group">
+                    <label for="password2">Confirm Password</label>
+                    <input type="password" id="password2" name="password" placeholder="Confirm Password"
+                        minlength="8" maxlength="16" required
+                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#])[A-Za-z0-9!@#]{8,16}$">
+                </div>
+                <button type="submit" id="submit-button">Register</button>
+            </form>
+            <div class="message-container" id="message-container">
+                <h3 id="valid-message">Don't Hesitate!</h3>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
